@@ -1,4 +1,4 @@
-﻿# Histórico de testes: botões mistos e carrossel
+# Histórico de testes: botões mistos e carrossel
 
 Atualizado em 13/11/2026. Este documento reúne os resultados dos testes do EvoGo na branch `fix/mixed-url-reply-buttons` e no Docker de teste local (`http://localhost:4000`). A alteração não foi publicada no registry nem integrada à `main-expertsa`. O servidor estável de produção permaneceu separado.
 
@@ -45,4 +45,3 @@ Foi identificado que `resizeThumbnail` devolvia o arquivo original quando pequen
 A correcao de formato nao comprova a eliminacao da area cinza. A comparacao visual no celular e WhatsApp Web permanece pendente de novo envio pelo usuario. Margens presentes na propria arte original nao sao removidas.
 
 Verificacao automatica: casos de PNG/WebP pequenos, JPEG horizontal, PNG vertical, proporcoes extremas, transparencia e dados invalidos foram adicionados. O teste nativo no Windows foi bloqueado pela dependencia WebP com CGO desativado; o teste do pacote completo passou no Docker (`go test ./pkg/sendMessage/service`).
-
