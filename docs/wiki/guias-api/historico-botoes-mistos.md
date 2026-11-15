@@ -1,4 +1,4 @@
-# Histórico de testes: botões mistos e carrossel
+﻿# Histórico de testes: botões mistos e carrossel
 
 Atualizado em 13/11/2026. Este documento reúne os resultados dos testes do EvoGo na branch `fix/mixed-url-reply-buttons` e no Docker de teste local (`http://localhost:4000`). A alteração não foi publicada no registry nem integrada à `main-expertsa`. O servidor estável de produção permaneceu separado.
 
@@ -37,3 +37,12 @@ O estado “success” do endpoint ou um recibo de transporte não demonstra com
 ## Imagem do carrossel
 
 A rotina de dimensões já era usada nos envios comuns de imagem, mas não no `ImageMessage` aninhado no cabeçalho do cartão. Ela agora é aplicada à imagem original no construtor do carrossel; o thumbnail continua sendo redimensionado separadamente. O usuário ainda observou layout ruim depois da atualização. Falta validar com uma imagem de origem conhecida e conferir dimensões/formato reais do arquivo para diferenciar metadados ausentes de proporção/corte do asset.
+
+## Miniatura JPEG do carrossel — 15/11/2026
+
+Foi identificado que `resizeThumbnail` devolvia o arquivo original quando pequeno, inclusive PNG/WebP, apesar do campo de destino ser `JPEGThumbnail`. O carrossel agora possui conversao JPEG dedicada, preservando a proporcao, limitando o maior lado a 600 pixels e compondo transparencia sobre fundo branco na miniatura. O arquivo original enviado e suas dimensoes permanecem intactos. Imagem indecodificavel retorna erro com o indice do cartao antes do upload.
+
+A correcao de formato nao comprova a eliminacao da area cinza. A comparacao visual no celular e WhatsApp Web permanece pendente de novo envio pelo usuario. Margens presentes na propria arte original nao sao removidas.
+
+Verificacao automatica: casos de PNG/WebP pequenos, JPEG horizontal, PNG vertical, proporcoes extremas, transparencia e dados invalidos foram adicionados. O teste nativo no Windows foi bloqueado pela dependencia WebP com CGO desativado; o teste do pacote completo passou no Docker (`go test ./pkg/sendMessage/service`).
+
