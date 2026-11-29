@@ -45,3 +45,13 @@ Foi identificado que `resizeThumbnail` devolvia o arquivo original quando pequen
 A correcao de formato nao comprova a eliminacao da area cinza. A comparacao visual no celular e WhatsApp Web permanece pendente de novo envio pelo usuario. Margens presentes na propria arte original nao sao removidas.
 
 Verificacao automatica: casos de PNG/WebP pequenos, JPEG horizontal, PNG vertical, proporcoes extremas, transparencia e dados invalidos foram adicionados. O teste nativo no Windows foi bloqueado pela dependencia WebP com CGO desativado; o teste do pacote completo passou no Docker (`go test ./pkg/sendMessage/service`).
+
+## Reteste visual — 15/11/2026
+
+O usuario reenviou apos a instalacao da conversao JPEG e informou que as partes cinzas permanecem. Portanto, a conversao de formato nao resolveu o defeito visual observado. Proxima verificacao: obter a imagem original ou URL exata do teste, medir dimensoes e transparencia e comparar com a area apresentada no cartao antes de propor corte ou normalizacao da midia original.
+
+## Inspecao da imagem 0311 e contrato — 15/11/2026
+
+`0311.png` mede 1280x720 (16:9), RGB sem canal alpha. A margem cinza do screenshot nao e transparencia desse arquivo. O contrato local `InteractiveMessage.Header` nao oferece altura do container nem modo fit/cover; largura e altura pertencem ao ImageMessage e ja sao preenchidas. Isso nao prova que todo cliente imponha a mesma proporcao, mas nao ha controle de altura automatica disponivel no builder atual.
+
+O guia oficial de marketing do WhatsApp, pagina 33, ilustra Carousel (17:10): https://whatsappbusiness.com/wp-content/uploads/2026/04/Best-Practices-for-Marketing-Messages-on-WhatsApp-.pdf . Trata-se de orientacao de templates comerciais, nao especificacao do transporte Whatsmeow nem prova da proporcao exata deste cliente. Uma normalizacao para preenchimento com recorte seria um teste adicional; nao foi aplicada. Nao alterar metadados para dimensoes falsas nem declarar eliminacao das faixas sem reteste visual.

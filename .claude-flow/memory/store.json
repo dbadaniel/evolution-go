@@ -1,0 +1,284 @@
+{
+  "entries": {
+    "cmd-1794598688828": {
+      "key": "cmd-1794598688828",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && git diff --stat && git diff pkg/sendMessage/service/send_service.go | head -400 && git log --oneline -15\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:38:08.828Z",
+      "lastAccessed": "2026-11-13T19:38:08.828Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:38:08.828Z"
+    },
+    "cmd-1794598695990": {
+      "key": "cmd-1794598695990",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && ls -la _evo-output/implementation-artifacts/mixed-url-reply-buttons/ && git status --short --ignored | head -30\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:38:15.990Z",
+      "lastAccessed": "2026-11-13T19:38:15.990Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:38:15.990Z"
+    },
+    "cmd-1794598735274": {
+      "key": "cmd-1794598735274",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && ls; ls third_party 2>/dev/null; ls patches 2>/dev/null; grep -n \\\"whatsmeow\\\" go.mod; git status --short third_party | head; ls third_party/whatsmeow 2>/dev/null | grep -i expertsa\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:38:55.274Z",
+      "lastAccessed": "2026-11-13T19:38:55.274Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:38:55.274Z"
+    },
+    "cmd-1794598741155": {
+      "key": "cmd-1794598741155",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && cat third_party/whatsmeow/expertsa_mixed_buttons.go && cat third_party/whatsmeow/EXPERTSA_PATCH.md && git -C . status --short third_party && grep -n -i \\\"expertsa\\\\|mixed\\\\|linked\\\" third_party/whatsmeow/send.go | head -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:39:01.155Z",
+      "lastAccessed": "2026-11-13T19:39:01.155Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:39:01.155Z"
+    },
+    "cmd-1794598748404": {
+      "key": "cmd-1794598748404",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad\\\" && mkdir -p wasrc && cd wasrc && base=https://raw.githubusercontent.com/vinikjkkj/wa-diff/0b2833ac2b7764f7dc6577532ce4e90af6656ff2/files && for f in WAWebBizTemplateAndInteractiveMessagesUtils WAWebInteractiveMessagesNativeFlowName WAWebParseInteractiveMessageProto WAWebParseNativeFlowMessageProto WAWebParseButtonsMessageProto WAWebParseTemplateMessageProto; do curl -s -o $f.js -w \\\"$f %{http_code} %{size_download}\\\\n\\\" --retry 3 $base/$f.js; done\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:39:08.404Z",
+      "lastAccessed": "2026-11-13T19:39:08.404Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:39:08.404Z"
+    },
+    "cmd-1794598756279": {
+      "key": "cmd-1794598756279",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && cat WAWebBizTemplateAndInteractiveMessagesUtils.js; echo; echo ------; cat WAWebInteractiveMessagesNativeFlowName.js; echo; echo -----; cat WAWebParseTemplateMessageProto.js; echo; curl -s --retry 3 \\\"https://api.github.com/search/code?q=buttonsViolateButtonImprovementsConstraints+repo:vinikjkkj/wa-diff\\\" | head -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:39:16.279Z",
+      "lastAccessed": "2026-11-13T19:39:16.279Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:39:16.279Z"
+    },
+    "cmd-1794598807884": {
+      "key": "cmd-1794598807884",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && base=https://raw.githubusercontent.com/vinikjkkj/wa-diff/0b2833ac2b7764f7dc6577532ce4e90af6656ff2/files && for f in WAWebParseInteractiveMessageProto WAWebParseButtonsMessageProto WAWebHandleMsgParser WAWebParseNativeFlowMessageProto WAWebParseCarouselMessageProto WAWebMsgGetters; do curl -s -o $f.js -w \\\"$f %{http_code} %{size_download}\\\\n\\\" --retry 5 --retry-all-errors $base/$f.js; done\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:07.884Z",
+      "lastAccessed": "2026-11-13T19:40:07.884Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:07.884Z"
+    },
+    "cmd-1794598814877": {
+      "key": "cmd-1794598814877",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && cat WAWebParseInteractiveMessageProto.js; echo ----; grep -n \\\"phone_only_feature\\\\|verifiedHsmEnvelope\\\\|hsm\\\\|native_flow\\\\|nativeFlowName\\\\|buttonsMessage\\\\|isBizSourceFromMarketingMessage\\\" WAWebHandleMsgParser.js | head -60\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:14.877Z",
+      "lastAccessed": "2026-11-13T19:40:14.877Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:14.877Z"
+    },
+    "cmd-1794598823905": {
+      "key": "cmd-1794598823905",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && base=https://raw.githubusercontent.com/vinikjkkj/wa-diff/0b2833ac2b7764f7dc6577532ce4e90af6656ff2/files && for f in WAWebNativeFlowValidation WAWebE2EProtoUtils; do curl -s -o $f.js -w \\\"$f %{http_code} %{size_download}\\\\n\\\" --retry 5 --retry-all-errors $base/$f.js; done; cat WAWebNativeFlowValidation.js; echo; echo ----; grep -n \\\"getBizNativeFlowName\\\\|isValidNativeFlowName\\\\|isSupportedInteractiveMessageVersion\\\\|isInteractiveMessageTypeEnabled\\\" WAWebE2EProtoUtils.js\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:23.905Z",
+      "lastAccessed": "2026-11-13T19:40:23.905Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:23.905Z"
+    },
+    "cmd-1794598829677": {
+      "key": "cmd-1794598829677",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && grep -n \\\"function R(\\\\|function I(\\\\|function x(\\\\|function N(\\\\|buttonsViolate\\\" WAWebE2EProtoUtils.js; sed -n '520,742p' WAWebE2EProtoUtils.js; echo -----; sed -n '735,850p' WAWebHandleMsgParser.js\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:29.677Z",
+      "lastAccessed": "2026-11-13T19:40:29.677Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:29.677Z"
+    },
+    "cmd-1794598833953": {
+      "key": "cmd-1794598833953",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && sed -n '255,470p' WAWebE2EProtoUtils.js\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:33.953Z",
+      "lastAccessed": "2026-11-13T19:40:33.953Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:33.953Z"
+    },
+    "cmd-1794598850685": {
+      "key": "cmd-1794598850685",
+      "value": "{\"command\":\"gh auth status 2>&1 | head -5; gh search code \\\"buttonsViolateButtonImprovementsConstraints\\\" --repo vinikjkkj/wa-diff --json path --limit 30 2>&1 | head -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:40:50.685Z",
+      "lastAccessed": "2026-11-13T19:40:50.685Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:40:50.685Z"
+    },
+    "cmd-1794598872027": {
+      "key": "cmd-1794598872027",
+      "value": "{\"command\":\"gh api repos/vinikjkkj/wa-diff/commits/0b2833ac2b7764f7dc6577532ce4e90af6656ff2 --jq '.commit.author.date' ; gh api repos/vinikjkkj/wa-diff/commits --jq '.[0] | .sha+\\\" \\\"+.commit.author.date'; for q in carouselCardsParsed isCarouselCard \\\"interactivePayload.buttons\\\"; do echo \\\"== $q\\\"; gh search code \\\"$q\\\" --repo vinikjkkj/wa-diff --json path --limit 40 --jq '.[].path' 2>&1; done\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:41:12.027Z",
+      "lastAccessed": "2026-11-13T19:41:12.027Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:41:12.027Z"
+    },
+    "cmd-1794598955819": {
+      "key": "cmd-1794598955819",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && base=https://raw.githubusercontent.com/vinikjkkj/wa-diff/0b2833ac2b7764f7dc6577532ce4e90af6656ff2/files && for f in WAWebGetInteractiveActionsFromButtons WAWebCarouselMsgUtils WAWebInteractiveBubble_react; do curl -s -o $f.js -w \\\"$f %{http_code} %{size_download}\\\\n\\\" --retry 5 --retry-all-errors $base/$f.js; done; cat WAWebGetInteractiveActionsFromButtons.js; echo ------; cat WAWebCarouselMsgUtils.js | head -150; echo -----; grep -n \\\"isCarouselCard\\\\|getInteractiveActionsFromButtons\\\\|isInteractiveCtaMessageEnabled\\\\|nativeFlowName\\\" WAWebInteractiveBubble_react.js | head -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:42:35.819Z",
+      "lastAccessed": "2026-11-13T19:42:35.819Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:42:35.819Z"
+    },
+    "cmd-1794598961402": {
+      "key": "cmd-1794598961402",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && cat WAWebCarouselMsgUtils.js; echo -----; grep -n \\\"isCarouselCard\\\\|isInteractiveCtaMessageEnabled\\\\|quoted_carousel_card\\\\|WAWebCarouselMsgUtils\\\\|function [a-zA-Z_$]*(e\\\\b.*{$\\\" WAWebGetInteractiveActionsFromButtons.js | head -60\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:42:41.402Z",
+      "lastAccessed": "2026-11-13T19:42:41.402Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:42:41.402Z"
+    },
+    "cmd-1794598973892": {
+      "key": "cmd-1794598973892",
+      "value": "{\"command\":\"cd \\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/wasrc\\\" && sed -n '92,190p;973,1104p' WAWebGetInteractiveActionsFromButtons.js\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:42:53.892Z",
+      "lastAccessed": "2026-11-13T19:42:53.892Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:42:53.892Z"
+    },
+    "cmd-1794599013363": {
+      "key": "cmd-1794599013363",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && sed -n '234,262p' pkg/sendMessage/service/send_service.go && grep -rn -i \\\"carousel\\\" pkg/routes/*.go | head -5 && sed -n '3905,3912p;3975,4010p' pkg/sendMessage/service/send_service.go\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:43:33.363Z",
+      "lastAccessed": "2026-11-13T19:43:33.363Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:43:33.363Z"
+    },
+    "cmd-1794599247157": {
+      "key": "cmd-1794599247157",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && grep -n -i \\\"biz\\\\|native_flow\\\\|getButtonType\\\\|interactive\\\" third_party/whatsmeow/send.go | head -80; sed -n '3780,3815p' pkg/sendMessage/service/send_service.go; sed -n '255,275p' pkg/sendMessage/service/send_service.go\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:47:27.157Z",
+      "lastAccessed": "2026-11-13T19:47:27.157Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:47:27.157Z"
+    },
+    "cmd-1794599251379": {
+      "key": "cmd-1794599251379",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && sed -n '1012,1045p;1170,1225p' third_party/whatsmeow/send.go; sed -n '3815,3900p;3940,3975p' pkg/sendMessage/service/send_service.go\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:47:31.379Z",
+      "lastAccessed": "2026-11-13T19:47:31.379Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:47:31.379Z"
+    },
+    "cmd-1794599274872": {
+      "key": "cmd-1794599274872",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && python - <<'EOF'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:47:54.872Z",
+      "lastAccessed": "2026-11-13T19:47:54.872Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:47:54.872Z"
+    },
+    "cmd-1794599280359": {
+      "key": "cmd-1794599280359",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && gofmt -l pkg/sendMessage/service/send_service.go; echo \\\"gofmt rc=$?\\\"; git diff pkg/sendMessage/service/send_service.go | grep -n \\\"^[+-]\\\" | tail -14\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:48:00.359Z",
+      "lastAccessed": "2026-11-13T19:48:00.359Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:48:00.359Z"
+    },
+    "cmd-1794599357601": {
+      "key": "cmd-1794599357601",
+      "value": "{\"command\":\"docker ps -a --format '{{.Names}}\\\\t{{.Image}}\\\\t{{.Status}}\\\\t{{.Ports}}' 2>&1 | head -20; docker context ls 2>&1 | head\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:49:17.601Z",
+      "lastAccessed": "2026-11-13T19:49:17.601Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:49:17.601Z"
+    },
+    "cmd-1794599368169": {
+      "key": "cmd-1794599368169",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && docker inspect evolution-go --format 'Entry={{json .Config.Entrypoint}} Cmd={{json .Config.Cmd}} WD={{.Config.WorkingDir}} Mounts={{json .Mounts}} Restart={{.HostConfig.RestartPolicy.Name}}' ; docker exec evolution-go sh -c 'ls -la /app 2>/dev/null | head -30; cat /etc/os-release | head -3; ls -la /app/*bak* /app/backup* 2>/dev/null'; cat Dockerfile; docker images --format '{{.Repository}}:{{.Tag}} {{.Size}}' | grep -i -E \\\"evogo|golang|evolution\\\" ; docker ps -a --format '{{.Names}} {{.Image}}' | grep -i -E \\\"build|verif|golang\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:49:28.169Z",
+      "lastAccessed": "2026-11-13T19:49:28.169Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:49:28.169Z"
+    },
+    "cmd-1794599480772": {
+      "key": "cmd-1794599480772",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && docker build --target build --build-arg VERSION=carousel-biz-test -t evolution-go:carousel-biz-builder . 2>&1 | tail -25\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:51:20.772Z",
+      "lastAccessed": "2026-11-13T19:51:20.772Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:51:20.772Z"
+    },
+    "cmd-1794599493003": {
+      "key": "cmd-1794599493003",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && MSYS_NO_PATHCONV=1 docker run --rm evolution-go:carousel-biz-builder sh -c 'cd /build && go test ./pkg/sendMessage/service 2>&1 | tail -8'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:51:33.003Z",
+      "lastAccessed": "2026-11-13T19:51:33.003Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:51:33.003Z"
+    },
+    "cmd-1794599530069": {
+      "key": "cmd-1794599530069",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && export MSYS_NO_PATHCONV=1 && BK=\\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/deploy\\\" && mkdir -p \\\"$BK\\\" && docker cp evolution-go:/app/server \\\"$BK/server.before-carousel-biz\\\" && sha256sum \\\"$BK/server.before-carousel-biz\\\" && cid=$(docker create evolution-go:carousel-biz-builder) && docker cp $cid:/build/server \\\"$BK/server.carousel-biz\\\" && docker rm $cid >/dev/null && sha256sum \\\"$BK/server.carousel-biz\\\" && docker cp \\\"$BK/server.carousel-biz\\\" evolution-go:/app/server && docker restart evolution-go >/dev/null && sleep 12 && docker ps --filter name=^evolution-go$ --format '{{.Status}}' && docker exec evolution-go sha256sum /app/server && docker logs --tail 25 evolution-go 2>&1 | cut -c1-220\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:52:10.069Z",
+      "lastAccessed": "2026-11-13T19:52:10.069Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:52:10.069Z"
+    },
+    "cmd-1794599543654": {
+      "key": "cmd-1794599543654",
+      "value": "{\"command\":\"sleep 8; docker logs --since 2m evolution-go 2>&1 | grep -v \\\"GIN-debug\\\" | grep -i -E \\\"connect|logged|error|panic|fatal\\\" | cut -c1-200 | tail -15; curl -s -o /dev/null -w \\\"health %{http_code}\\\\n\\\" http://localhost:4000/\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:52:23.654Z",
+      "lastAccessed": "2026-11-13T19:52:23.654Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:52:23.654Z"
+    },
+    "cmd-1794599900904": {
+      "key": "cmd-1794599900904",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && grep -rn -i \\\"imageFile\\\\|FormFile\\\\|base64\\\\.\\\\|MultipartForm\\\" pkg/sendMessage --include=*.go | grep -v _test | head -30; grep -n \\\"func (s \\\\*sendHandler) SendCarousel\\\" -A 40 pkg/sendMessage/handler/*.go | head -70\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:58:20.904Z",
+      "lastAccessed": "2026-11-13T19:58:20.904Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:58:20.904Z"
+    },
+    "cmd-1794599919830": {
+      "key": "cmd-1794599919830",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && python - <<'EOF'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T19:58:39.830Z",
+      "lastAccessed": "2026-11-13T19:58:39.830Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T19:58:39.830Z"
+    },
+    "cmd-1794600037272": {
+      "key": "cmd-1794600037272",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && export MSYS_NO_PATHCONV=1 && docker build --target build --build-arg VERSION=carousel-biz-imagefile-test -t evolution-go:carousel-biz-builder . 2>&1 | grep -E \\\"ERROR|error|DONE|\\\\.go:\\\" | tail -12 && BK=\\\"C:/Users/dbada/AppData/Local/Temp/claude/f82fe9cb6de664a2/68cb7b04-6c12-477f-bba8-9463cc3761d5/scratchpad/deploy\\\" && cid=$(docker create evolution-go:carousel-biz-builder) && docker cp $cid:/build/server \\\"$BK/server.carousel-imagefile\\\" && docker rm $cid >/dev/null && docker cp \\\"$BK/server.carousel-imagefile\\\" evolution-go:/app/server && docker restart evolution-go >/dev/null && sleep 25 && docker exec evolution-go sha256sum /app/server && docker logs --since 1m evolution-go 2>&1 | grep -i -E \\\"events.Connected|LoggedOut|panic\\\" | cut -c1-160\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T20:00:37.272Z",
+      "lastAccessed": "2026-11-13T20:00:37.272Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T20:00:37.272Z"
+    },
+    "cmd-1794600216162": {
+      "key": "cmd-1794600216162",
+      "value": "{\"command\":\"cd \\\"d:/Expertsa dev/evolution-go\\\" && ls -la Exsa-azul.png && file Exsa-azul.png\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-11-13T20:03:36.162Z",
+      "lastAccessed": "2026-11-13T20:03:36.162Z",
+      "accessCount": 0,
+      "expiresAt": "2026-12-13T20:03:36.162Z"
+    }
+  },
+  "version": "3.0.0"
+}

@@ -40,6 +40,7 @@ Ambientes de produção reais sofrem com oscilações de rede, mudanças silenci
 
 ### 4. Mensagens Interativas Multiplataforma (Android, iOS e WhatsApp Web)
 - **Guia de utilização:** [Botões, CTA, Pix, listas e carrossel](docs/wiki/guias-api/guia-botoes-expertsa.md), com campos obrigatórios e opcionais, payloads, cURL para WSL, respostas por webhook e compatibilidade efetivamente validada.
+- **Guia completo do carrossel:** [Contrato de `/send/carousel`](docs/wiki/guias-api/guia-carrossel-expertsa.md), com campos obrigatórios e opcionais, imagens por URL/base64, vídeos, botões, exemplos, eventos e limitações da implementação atual.
 - **Botões de resposta rápida (`POST /send/button`):** Replies textuais são enviados como `InteractiveMessage` no nível principal, sem envelope `ViewOnceMessage`; formato confirmado em celular e WhatsApp para Windows. Cada botão usa `type: "reply"`, `id` e `displayText`.
 - **Pix (`payment_info`):** Envia chave estática em `InteractiveMessage` no nível principal com payload de pagamento sem valor, seguindo a referência do WPPConnect. O envio foi confirmado no celular e no WhatsApp Web/Desktop na stage local. A API valida CPF Pix, normaliza sua formatação e retorna HTTP 400 para CPF inválido.
 - **Listas (`POST /send/list`):** `ListMessage` no nível principal com transporte `product_list`, sem envelope ou nó `bot`. Envio e abertura do menu confirmados no celular e WhatsApp Web. O ajuste restrito da biblioteca está em `third_party/whatsmeow`.

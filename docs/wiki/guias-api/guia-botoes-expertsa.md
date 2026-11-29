@@ -248,6 +248,8 @@ Não há seleção múltipla nesse contrato. A resposta identifica uma linha esc
 
 ## 5. Carrossel: `/send/carousel`
 
+Consulte o [guia completo e atualizado do carrossel](guia-carrossel-expertsa.md) para o contrato detalhado, incluindo `imageFile` em base64, prioridades de mídia, exemplos de integração e limitações.
+
 O carrossel possui um contrato próprio. Não reutilize os objetos de `/send/button` sem adaptar os campos.
 
 | Campo | Regra atual |

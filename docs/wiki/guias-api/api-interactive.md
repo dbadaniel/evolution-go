@@ -322,6 +322,8 @@ curl -X POST http://localhost:4000/send/list \
 
 ## Enviar Carrossel
 
+> **Referência atualizada:** consulte o [guia completo do carrossel](guia-carrossel-expertsa.md), conferido no código em 17/11/2026. Ele esclarece as diferenças desta seção antiga: o handler valida mínimo de **1 card**, mídia não é obrigatória na validação HTTP e imagens também podem ser enviadas por `imageFile` em base64. As recomendações de apresentação não são validações do servidor.
+
 Envia uma mensagem com cards deslizáveis (carrossel), cada um com imagem, texto, rodapé e botões. Ideal para catálogos de produtos, planos e portfólios.
 
 **Endpoint**: `POST /send/carousel`
