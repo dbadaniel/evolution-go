@@ -544,6 +544,10 @@ func (w *whatsmeowService) StartClient(cd *ClientData) {
 	}
 	clientLog := waLog.Stdout("Client", minLevel, true)
 	client := whatsmeow.NewClient(deviceStore, clientLog)
+	// Delivery receipts are independent from read receipts and online presence.
+	// Force normal delivery receipts so WhatsApp displays the delivered ticks
+	// even when AlwaysOnline is disabled and readMessages is false.
+	client.SetForceActiveDeliveryReceipts(true)
 
 	if cd.IsProxy {
 		var proxyConfig ProxyConfig
