@@ -392,7 +392,9 @@ func (w *whatsmeowService) getPostgresAuthContainer(log waLog.Logger) (*sqlstore
 	}
 
 	container := sqlstore.NewWithDB(w.authDB, "postgres", log)
-	if err := container.Upgrade(context.Background()); err != nil {
+	upgradeCtx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
+	defer cancel()
+	if err := container.Upgrade(upgradeCtx); err != nil {
 		return nil, fmt.Errorf("failed to upgrade database: %w", err)
 	}
 

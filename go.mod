@@ -3,7 +3,7 @@ module github.com/EvolutionAPI/evolution-go
 go 1.26.0
 
 require (
-	github.com/chai2010/webp v1.1.1
+	github.com/chai2010/webp v1.4.0
 	github.com/gabriel-vasile/mimetype v1.4.5
 	github.com/gin-gonic/gin v1.10.0
 	github.com/gomessguii/logger v0.0.3
